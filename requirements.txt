@@ -1,0 +1,7 @@
+# Dependencias principales
+paho-mqtt>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+
+# Opcional: para mejor manejo de fechas y logging
+pytz
